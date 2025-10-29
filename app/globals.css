@@ -1,3 +1,8 @@
+body {
+  border: 5px dashed red;
+}
+
+
 :root {
   --max-width: 1100px;
   --border-radius: 12px;
